@@ -1,2 +1,2 @@
-Welcome to the Coding-Practice wiki!
+Welcome to the Coding-Practice wiki!<br>
 Home test!
