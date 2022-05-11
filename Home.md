@@ -1,2 +1,4 @@
 Welcome to the Coding-Practice wiki!<br>
-Home test!
+
+page naming rule<br>
+## \<problem number> \<stage number>-\<sub number>
