@@ -1,6 +1,5 @@
 Welcome to the Coding-Practice wiki!<br>
 
 page naming rule<br>
-## \<problem number> \<stage number>_\<sub number>
-
+## \<stage number>_\<sub number> \<problem number>
 # Working In Progress!
