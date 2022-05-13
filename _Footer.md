@@ -1,3 +1,3 @@
 # I am getting used to Github!
-[7_1 1712 hints](https://github.com/FuneralforaFriend/Coding-Practice/wiki/7_1-1712-hint)<br>
-[7_7 2839 hints](https://github.com/FuneralforaFriend/Coding-Practice/wiki/7_7-2839-hints)
+## [7_1 1712 hints](https://github.com/FuneralforaFriend/Coding-Practice/wiki/7_1-1712-hint)<br>
+## [7_7 2839 hints](https://github.com/FuneralforaFriend/Coding-Practice/wiki/7_7-2839-hints)
