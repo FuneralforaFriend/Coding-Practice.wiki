@@ -2,8 +2,8 @@
 ## [7_1 1712 hints](https://github.com/FuneralforaFriend/Coding-Practice/wiki/7_1-1712-hints)<br>
 ## [7_2 2292 hints](https://github.com/FuneralforaFriend/Coding-Practice/wiki/7_2-2292-hints)<br>
 ## [7_3 1193 hints](https://github.com/FuneralforaFriend/Coding-Practice/wiki/7_3-1193-hints)<br>
-## [7_4 hints]()
-## [7_5 hints]()
-## [7_6 hints]()
+## [7_4 2869 hints]()
+## [7_5 10250 hints]()
+## [7_6 2775 hints]()
 ## [7_7 2839 hints](https://github.com/FuneralforaFriend/Coding-Practice/wiki/7_7-2839-hints)<br>
-## [7_8 hints]()
+## [7_8 10757 hints]()
