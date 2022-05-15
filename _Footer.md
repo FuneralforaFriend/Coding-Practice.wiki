@@ -14,3 +14,10 @@
 ## [8_4 1929 hints](https://github.com/FuneralforaFriend/Coding-Practice/wiki/8_4-1929-hints)<br>
 ## [8_5 4948 hints](https://github.com/FuneralforaFriend/Coding-Practice/wiki/8_5-4948-hints)<br>
 ## [8_6 9020 hints](https://github.com/FuneralforaFriend/Coding-Practice/wiki/8_6-9020-hints)<br>
+
+## [9_1 10872 hints](https://github.com/FuneralforaFriend/Coding-Practice/wiki/9_1-10872-hints)<br>
+## [9_2-10870-hints](https://github.com/FuneralforaFriend/Coding-Practice/wiki/9_2-10870-hints)<br>
+## [9_3 17478 hints](https://github.com/FuneralforaFriend/Coding-Practice/wiki/9_3-17478-hints)<br>
+## [9_4 2447 hints](https://github.com/FuneralforaFriend/Coding-Practice/wiki/9_4-2447-hints)<br>
+## [9_5 11729 hints](https://github.com/FuneralforaFriend/Coding-Practice/wiki/9_5-11729-hints)<br>
+
