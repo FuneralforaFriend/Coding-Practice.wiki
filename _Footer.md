@@ -1,4 +1,4 @@
-# I am getting used to Github!
+# [stages](https://www.acmicpc.net/step)<br>
 ## [7_1 1712 hints](https://github.com/FuneralforaFriend/Coding-Practice/wiki/7_1-1712-hints)<br>
 ## [7_2 2292 hints](https://github.com/FuneralforaFriend/Coding-Practice/wiki/7_2-2292-hints)<br>
 ## [7_3 1193 hints](https://github.com/FuneralforaFriend/Coding-Practice/wiki/7_3-1193-hints)<br>
