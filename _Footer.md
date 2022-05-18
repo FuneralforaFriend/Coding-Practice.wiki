@@ -21,3 +21,4 @@
 ## [9_4 2447 hints](https://github.com/FuneralforaFriend/Coding-Practice/wiki/9_4-2447-hints)<br>
 ## [9_5 11729 hints](https://github.com/FuneralforaFriend/Coding-Practice/wiki/9_5-11729-hints)<br>
 
+## [13_7 1002 hints](https://github.com/FuneralforaFriend/Coding-Practice/wiki/13_7-1002-hints)<br>
